@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import {
-  ArrowDown, ArrowUpRight, BrainCircuit, Check, Code2, Download,
+  ArrowDown, ArrowUpRight, BrainCircuit, Check, Code2,
   Github, Linkedin, Mail, Menu, Network, PanelsTopLeft, Send, X, Zap,
 } from 'lucide-react'
 import { experience, focusAreas, metrics, principles, profile, projects, skillGroups } from './data/portfolio'
@@ -58,10 +58,10 @@ function App() {
             <h2 className="hero-role">{profile.role}</h2>
             <p className="hero-headline">Designing systems that scale.<br /><span>Engineering what comes next.</span></p>
             <p className="hero-intro">{profile.intro}</p>
-            <div className="hero-actions">
+            {/* <div className="hero-actions">
               <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
               <a className="button button-ghost" href={profile.resumePath} download><Download size={16} /> Download resume</a>
-            </div>
+            </div> */}
             <div className="social-links">
               <a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={12} /></a>
               <a href={profile.github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={12} /></a>
